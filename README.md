@@ -13,6 +13,8 @@
 
 ## 如何试用
 
+从 [v0.16.0](https://github.com/tangyang666/ErhaiTouchKeyboard/releases/tag/v0.16.0) 起，键盘标签和应用版本跟随 [Pad 项目版本](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/v0.16.0/VERSION)。本次沿用 `dev` 的键盘盖检测策略，试用前请核对自己的构建。详见 [接入 PR #747](https://github.com/yzddmr6/onepluspad-2pro-macos/pull/747) 和 [测试步骤与反馈 #748](https://github.com/yzddmr6/onepluspad-2pro-macos/issues/748)。
+
 使用与自己设备、系统和磁盘布局匹配的私有构建。上游试用工具把特定版本的应用放入 Project 卷并重新生成信任缓存。只用临时启动方式验证，保留实体键盘备用。正常重启会恢复原启动路径，测试期间的文件、权限和偏好变更会保留。
 
 - 退出可能同时运行的独立版虚拟键盘。取下键盘盖，点「文本编辑」的空白文档。菜单栏可控制自动展开、完全隐藏、大小和布局。
@@ -28,7 +30,7 @@
 python3 build.py test
 python3 build.py release
 (cd dist && shasum -a 256 -c SHA256SUMS)
-unzip -q dist/ErhaiTouchKeyboard-0.4.1.zip -d .build/verify
+unzip -q dist/ErhaiTouchKeyboard-0.16.0.zip -d .build/verify
 python3 build.py verify --app .build/verify/ErhaiTouchKeyboard.app
 ```
 
@@ -47,4 +49,4 @@ python3 build.py verify --app .build/verify/ErhaiTouchKeyboard.app
 
 ## English
 
-This is a desktop input palette for a matching OnePlus Pad macOS build. It supports floating, docked and split typing. Keep the stock agent, login and lock screens. Use the host tests above or the pinned **RAM-only** trial with your own matching build. The ZIP is an input to the build system. Do not install it by hand or flash it. Reboot restores the previous boot path. Normal user data changes persist. The earlier OPD2409 smoke report applies to a local v0.16.0 prototype. Hardware testing of this release is still needed.
+This is a desktop input palette for a matching OnePlus Pad macOS build. Version v0.16.0 follows the Pad release number and retains the keyboard-cover policy from the dev branch. It supports floating, docked and split typing. Keep the stock agent, login and lock screens. Use the host tests above or the pinned **RAM-only** trial with your own matching build. The ZIP is an input to the build system. Do not install it by hand or flash it. Reboot restores the previous boot path. Normal user data changes persist. The earlier OPD2409 smoke report applies to a local v0.16.0 prototype. Hardware testing of this release is still needed.

@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent
 SRC = Path('Sources')
 NAME = 'ErhaiTouchKeyboard'
 IDENTIFIER = 'org.erhai.inputmethod.touchkeyboard'
-VERSION = '0.4.1'
+VERSION = '0.16.0'
 RIGHTS = {'com.apple.developer.hid.virtual.device': True}
 FRAMEWORKS = ['-framework', 'AppKit', '-framework', 'Carbon', '-framework', 'InputMethodKit']
 
