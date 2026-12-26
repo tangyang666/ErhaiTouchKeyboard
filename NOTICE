@@ -1,0 +1,45 @@
+ErhaiTouchKeyboard
+SPDX-License-Identifier: BSD-2-Clause-Patent
+
+Copyright (c) 2026 tangyang666 and contributors.
+Integrated for community testing. This is an independent project.
+No Apple binaries, OS images, vendor firmware or language dictionaries
+are distributed.
+
+OPPO Pad Mini (OPD2515) Native macOS Port
+  Origin: https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release
+  Revision: 3e0f31ef6f454be5055442a8915081d611078ef8
+  Authors: GuangYiDing, UniXNU contributors and OPPO Pad Mini contributors.
+  BSD-2-Clause-Patent. Copyright notices, upstream attribution and terms
+  in Licenses/Mini/LICENSE, NOTICE and THIRD_PARTY_NOTICES.md.
+  The OPDTouchControl keyboard, settings and test patterns informed or
+  are adapted in Sources/Keyboard, Sources/Shared, Sources/App and Tests.
+  Changes include gesture dispatch, resizing, split-window hit-testing,
+  focus handoff, secure-input handling, dictation and offscreen tests.
+  The original project's wider notices are included for attribution.
+  No kernel drivers, IME service or Rime runtime are included.
+
+OnePlus Pad 2 Pro macOS
+  Origin: https://github.com/yzddmr6/onepluspad-2pro-macos
+  Revisions: f28ed30f854dd3304d0c65c71bffe3bf76ce8f70
+             99d7077fe9ae0889d7c428395dc91a27b5b6fb83
+             03aee4990260644e69be3176de9745f4fc33c84d
+  Authors: yzddMr6 and contributors.
+  BSD-2-Clause-Patent, see Licenses/OnePlusPad/LICENSE.
+  The input palette, its name and connection, focus and web refresh,
+  HID policy, display geometry and test cases follow userland/osk and
+  the tablet touch interface. OskPolicy.h and Sm8750BoardServices.h
+  are the last revision's headers. Tests/osk_policy.cpp adapts its
+  userland/osk/tests/osk_policy.cpp to the external header location.
+  The desktop palette does not include or replace the session agent.
+
+Virtual keyboard HID bridge
+  Origin: https://github.com/dudu-cyan/onepluspad-2pro-macos
+  Revision: 5ea338011d7cfca76adc36136baca1ab5ceae749 (PR 373)
+  Authors: dudu-cyan and OnePlus Pad 2 Pro macOS contributors.
+  BSD-2-Clause-Patent, see Licenses/OnePlusPad/LICENSE.
+  Sources/HID includes VirtualKeyboardReport.h and adapts VKeyHidBridge
+  for complete reports, per-user device identity and desktop gating.
+
+The exact source paths and digests of imported or referenced originals
+are in Origins.json in the source repository.

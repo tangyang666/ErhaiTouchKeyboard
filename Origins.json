@@ -1,0 +1,172 @@
+{
+  "Mini": {
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "commit": "3e0f31ef6f454be5055442a8915081d611078ef8",
+    "files": {
+      "tools/tablet/OPDTouchControl/Keyboard/OPDInputSourceManager.swift": {
+        "blob": "63df6aa4907dbe34176f12e7d0452d5bececa1c1",
+        "sha256": "54c9e6ef3414d4af0a33c6fa6f6ffe1af10e701a89d81f55c6624f04e50135fc",
+        "local": "Sources/Keyboard/OPDInputSourceManager.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDKeyboardEngine.swift": {
+        "blob": "43f775b358d66ae31f2224a300e05f184c53ddd8",
+        "sha256": "da97742552d50c9ac5ad5f5b14a8cf2acf7cc97e03bbc7bd8707ca357064b186",
+        "local": "Sources/Keyboard/OPDKeyboardEngine.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDKeyboardIPC.swift": {
+        "blob": "a18471224ddceaeec0b12ee8eec7a28b76fa9933",
+        "sha256": "a43542a9485e8e189ec7b4d8cbfcc876f1fd49fe728a86d2388fc7aa81f5f56f",
+        "local": "Sources/Shared/OPDKeyboardIPC.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDKeyboardLayout.swift": {
+        "blob": "dc04a47101c89a6dc791022e94b2f9d3a92d989c",
+        "sha256": "1797298d2ae278a48ee008410e6066f5c53249f9ff037f27a72ca1ce61644d17",
+        "local": "Sources/Keyboard/OPDKeyboardLayout.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDKeyboardPanel.swift": {
+        "blob": "b56be5b337a0965a363b8984ba8a23b48226d9f0",
+        "sha256": "dc6d53dd2d204ad1866bdf4ec2b68a65c7175de95f7f1b208e1cce242e9ba403",
+        "local": "Sources/Keyboard/OPDKeyboardPanel.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDMultiTouchKeyView.swift": {
+        "blob": "4c3bd2d23fe0920ff2593b9ebc537087b17fac63",
+        "sha256": "3f9b5b1122cbe7d5ba4f3d9352bab53d2f0c8e2dbe24cf9c0e00045fc84a5b46",
+        "local": "Sources/Keyboard/OPDMultiTouchKeyView.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDQuickTypeEngine.swift": {
+        "blob": "26c2632f814e4602438a48a89a581338407d1137",
+        "sha256": "76ad53dab96a6fe50e896ce3abdd448c387d629566fb2ffd7c2d85a220ec0c54",
+        "local": "Sources/Keyboard/OPDQuickTypeEngine.swift"
+      },
+      "tools/tablet/OPDTouchControl/Keyboard/OPDTopBarView.swift": {
+        "blob": "4eb9d3f94052a834a9cccc85e5169018821cab98",
+        "sha256": "160345d8230993afe7e333527a24d871217d45fab4542f09b4da8e67fcc829d4",
+        "local": "Sources/Keyboard/OPDTopBarView.swift"
+      },
+      "LICENSE": {
+        "blob": "6ef3421edd3d7db2477bf836ad86b7ff06fac6e9",
+        "sha256": "f3833b61abbea16198e30dba3cb4fb495e2e701f75e31672a50335c336d84e07",
+        "local": "Licenses/Mini/LICENSE"
+      },
+      "NOTICE": {
+        "blob": "12622344fac21aa23f519bcb73f607ce7268d849",
+        "sha256": "7481ffd405dfbb088fb5c6527a618e38ebc7f37e2f282daa326d05b4187007e3",
+        "local": "Licenses/Mini/NOTICE"
+      },
+      "THIRD_PARTY_NOTICES.md": {
+        "blob": "c210593f2cc7369619ae1be22f929def65aecf36",
+        "sha256": "bb0b109883863e6e1e753e542e5ddc8c6c61f79c1d1698bb314c58d5c2fb119e",
+        "local": "Licenses/Mini/THIRD_PARTY_NOTICES.md"
+      },
+      "tools/tablet/OPDTouchControl/OPDInteractionCore.swift": {
+        "blob": "ac6a00f8595df9281f3d79425a8e4c375a54bcba",
+        "sha256": "7b6923413da322cffea6d81d1dcda6943115cee9b8a223dcc7e6804ec1bdc6fa",
+        "local": "Sources/Keyboard/OPDInteractionCore.swift"
+      },
+      "tools/tablet/OPDTouchControl/OPDSettingsViews.swift": {
+        "blob": "6833ecaf14c825c91ca1e5049bf3bcf5047d63e5",
+        "sha256": "bfacb0d238dc5212653f8abcc9d69f140af262ee0ca2de9e059d9e0070786b38",
+        "local": "Sources/App/KeyboardSettings.swift"
+      }
+    }
+  },
+  "Erhai": {
+    "url": "https://github.com/dudu-cyan/onepluspad-2pro-macos",
+    "commit": "5ea338011d7cfca76adc36136baca1ab5ceae749",
+    "files": {
+      "LICENSE": {
+        "blob": "d1471d8073aceaeac10717d80793e84ec00e0ae4",
+        "sha256": "ebe1a7f4dea1f2300521cf6c8f9cbad3d4d76d0659c8ca0fee2645b02139499a",
+        "local": "Licenses/OnePlusPad/LICENSE"
+      },
+      "userland/vkeyboard/ErhaiVirtualKeyboardReport.h": {
+        "blob": "390b57ed0437e62ccf9d1d4ebeab1b4efa3d71e4",
+        "sha256": "951b15132294d1137a823268a8bb2f3fafa1ccbf44bc66ec3d853804b2c71e35",
+        "local": "Sources/HID/VirtualKeyboardReport.h"
+      },
+      "userland/vkeyboard/VKeyHidBridge.m": {
+        "blob": "3f956da7bf66a1746dbd812710cdd952d31762aa",
+        "sha256": "95f033b9e75d7384f1bb0ebe6a71fc7298ad478c6d48b7308fefb44913ad2989",
+        "local": "Sources/HID/OPDTouchBridge.m"
+      },
+      "userland/vkeyboard/VKeyHidBridge.h": {
+        "blob": "b8fd5fab2b34ff4e32110a46080da6da758a72cc",
+        "sha256": "0772f5b68b244c393875729224d61b91c4b82e2ac251f97409457c61397b955a",
+        "local": "Sources/HID/OPDTouchBridge.h"
+      }
+    }
+  },
+  "ErhaiBase": {
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+    "commit": "f28ed30f854dd3304d0c65c71bffe3bf76ce8f70",
+    "files": {
+      "userland/osk/erhai-osk.m": {
+        "blob": "2fcb230c0cb986d9624822c49ce688da732c6019",
+        "sha256": "1a89cbf04b69a180aaa7d06165f7f0052b89c33198ec665403400d14e47b20a7",
+        "local": "Sources/App/DesktopSession.swift"
+      },
+      "drivers/board/erhai/touch/TouchScreenHid.h": {
+        "blob": "033826758791ecb424dd47c15cc1a0b6c84c284f",
+        "sha256": "76e4b73c299a0c4b1d6c48ff098167718d6f395c8c1382b7e9137ff7cb265458",
+        "local": "Sources/HID/TouchEdges.h"
+      },
+      "drivers/board/erhai/touch/TouchNative.h": {
+        "blob": "2df2335112149a47362b2c8fc2ec05f10a97ef85",
+        "sha256": "fb59f21f17f70058875a72b3df4706c847d97001c309f6669c5114dc9e6ba73b",
+        "local": "Sources/HID/TouchEdges.h"
+      },
+      "drivers/common/include/TouchRotation.h": {
+        "blob": "1b72aa51a5582c24c59c2016dc91c351294862b9",
+        "sha256": "271c3a91b2d50f01b555c0203063b1517992f49c0bbafdd7959990954c8467da",
+        "local": "Sources/Keyboard/DisplayGeometry.swift"
+      },
+      "boards/erhai/board.toml": {
+        "blob": "9b5876756b0233b878c8a33c97ce74829442e08a",
+        "sha256": "88d1bb091a77a3cedc3089eca90bf63b8fbdbdcf3d5608bf17236b9f21168987",
+        "local": "Tests/LayoutTests.swift"
+      }
+    }
+  },
+  "DesktopPalette": {
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+    "commit": "99d7077fe9ae0889d7c428395dc91a27b5b6fb83",
+    "files": {
+      "userland/osk/TouchKeyboard.m": {
+        "blob": "7b5cf48f15f22683ef26aeadddf9394b4267f098",
+        "sha256": "3575f38a3e260a3d4ad4ae5b29ce2f6c1b8affd5af43910939b89f572740c8a5",
+        "local": "Sources/GlassFocus.m"
+      },
+      "userland/osk/build.py": {
+        "blob": "f97a6f3e9e33f4b2f570ea8b48b2885bc9e6fe00",
+        "sha256": "692d95a77aafd8908353e9339e236d0fb21ff6d5218c2208a308a9ff16429afb",
+        "local": "build.py"
+      }
+    }
+  },
+  "DesktopPolicy": {
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+    "commit": "03aee4990260644e69be3176de9745f4fc33c84d",
+    "files": {
+      "userland/osk/OskPolicy.h": {
+        "blob": "31a3f09c3b1114180e6910ad7dd2a6fcc91c0d0c",
+        "sha256": "0529f7a9ddf952cc2b9757c1441d4a0d2765035e98cebffa51832c20e9e86f60",
+        "local": "Sources/HID/OskPolicy.h"
+      },
+      "drivers/common/include/Sm8750BoardServices.h": {
+        "blob": "d7a8766bc70a9621f6eb38568fa417067894aba7",
+        "sha256": "3a9b3768413cea40339145430a42e8ed2dc2c389c3a8956ce09843f2848a031f",
+        "local": "Sources/HID/Sm8750BoardServices.h"
+      },
+      "userland/osk/tests/osk_policy.cpp": {
+        "blob": "317f53fdf7661f1d4f7333782d08a0d906440f50",
+        "sha256": "e4b5abe196233141068f740bc798c70fa2ba0d5de0702a159a59e1b8b5ebd165",
+        "local": "Tests/osk_policy.cpp"
+      },
+      "userland/osk/erhai-osk.m": {
+        "blob": "1268255f64787f85cc098244e5e34a8befd1ebb7",
+        "sha256": "a4727a98a6466e98e7270dc2e1542c1035d7c38b51d7bec216caf950d4d90d5f",
+        "local": "Sources/HID/OPDTouchBridge.m"
+      }
+    }
+  }
+}
