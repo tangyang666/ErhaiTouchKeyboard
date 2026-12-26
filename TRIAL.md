@@ -44,7 +44,7 @@ python3 build.py verify --app .build/verify/ErhaiTouchKeyboard.app
 git clone https://github.com/tangyang666/ErhaiTouchKeyboard.git keyboard-trial
 cd keyboard-trial
 git clone --no-checkout https://github.com/yzddmr6/onepluspad-2pro-macos.git "$HOME/pad-sources"
-export PAD_REPO="$HOME/pad-sources"
+PAD_REPO="$HOME/pad-sources"
 git -C "$PAD_REPO" cat-file -e '03aee4990260644e69be3176de9745f4fc33c84d^{commit}'
 PAD_REPO="$PAD_REPO" python3 Tests/test_trial.py
 ```
@@ -74,4 +74,4 @@ python3 trial.py \
 
 退出其他虚拟键盘。取下键盘盖，打开「文本编辑」的空白文档，试着跨左右两侧按 Shift 和字母，缩小再展开，旋转后点选两边的按键。登录与锁屏仍由系统处理。输入异常时用备用实体键盘保存工作并正常重启。
 
-请在[本仓测试讨论](https://github.com/tangyang666/ErhaiTouchKeyboard/issues)留下机型、构建提交、显示缩放、应用、输入法、操作步骤和复现次数。请勿提交密码、序列号、无线地址、私人路径、完整日志、镜像或真实输入内容。
+请在[本仓测试帖 #1](https://github.com/tangyang666/ErhaiTouchKeyboard/issues/1)留下机型、构建提交、显示缩放、应用、输入法、操作步骤和复现次数。请勿提交密码、序列号、无线地址、私人路径、完整日志、镜像或真实输入内容。
